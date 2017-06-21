@@ -1,5 +1,8 @@
 ## TODO List:
 
+
+### 推荐参考学习资源
+>- [Think Python 2e》最新版中文翻译](http://www.codingpy.com/books/thinkpython2/index.html)
 ### Basic
 
 ### OOP

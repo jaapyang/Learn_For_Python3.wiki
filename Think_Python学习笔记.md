@@ -3,6 +3,7 @@
 
 ### 推荐参考学习资源
 >- [What is Python? Why is Python?](http://insights.thoughtworkers.org/full-stack-python/)
+>- [如果编程语言是女人](http://www.vaikan.com/if-programming-languages-are-woman/)
 >- [《Think Python 2e》最新版中文翻译](http://www.codingpy.com/books/thinkpython2/index.html)
 >- [Python中文开发者社区](http://www.pythontab.com/)
 >- [RQAlpha](https://www.ricequant.com/)

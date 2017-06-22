@@ -10,3 +10,5 @@
 - [如果编程语言是女人](http://www.vaikan.com/if-programming-languages-are-woman/)
 - [RQAlpha](https://www.ricequant.com/)
 - [Python中文开发者社区](http://www.pythontab.com/)
+
+#### [how to visite google](http://www.ggfwzs.com/)

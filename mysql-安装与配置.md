@@ -3,3 +3,6 @@
 下载地址1：https://pan.baidu.com/s/1hrS5KUw 密码: sug9
 
 下载地址2：http://download.csdn.net/detail/zhangguo5/9773842
+
+
+[入门无忧 MySql教程](http://www.rm5u.com/mysql/mysql-install.html)
